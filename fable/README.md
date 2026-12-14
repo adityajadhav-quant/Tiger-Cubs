@@ -14,8 +14,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Steadfast Capital Management](steadfast-capital-management.md) | done (facts only) |
 | [Discovery Capital Management](discovery-capital-management.md) | done |
 | [Egerton Capital](egerton-capital.md) | done |
-| Deerfield Management | next |
-| Light Street Capital | to do |
+| [Deerfield Management](deerfield-management.md) | done |
+| Light Street Capital | next |
 | Pantera Capital | to do |
 | D1 Capital Partners | to do |
 | Avala Global | to do |
