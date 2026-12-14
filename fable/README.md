@@ -18,8 +18,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Light Street Capital](light-street-capital.md) | done |
 | [Pantera Capital](pantera-capital.md) | done |
 | [D1 Capital Partners](d1-capital-partners.md) | done |
-| Avala Global | next |
-| Anomaly Capital | to do |
+| [Avala Global](avala-global.md) | done |
+| Anomaly Capital | next |
 | Addition | to do |
 | SRS Investment Management | to do |
 | Tybourne Capital | to do |
