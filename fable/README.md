@@ -10,8 +10,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Viking Global Investors](viking-global-investors.md) | done |
 | [Maverick Capital](maverick-capital.md) | done |
 | [Coatue Management](coatue-management.md) | done |
-| Tiger Global Management | next |
-| Steadfast Capital Management | to do |
+| [Tiger Global Management](tiger-global-management.md) | done |
+| Steadfast Capital Management | next |
 | Discovery Capital Management | to do |
 | Egerton Capital | to do |
 | Deerfield Management | to do |
