@@ -17,8 +17,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Deerfield Management](deerfield-management.md) | done |
 | [Light Street Capital](light-street-capital.md) | done |
 | [Pantera Capital](pantera-capital.md) | done |
-| D1 Capital Partners | next |
-| Avala Global | to do |
+| [D1 Capital Partners](d1-capital-partners.md) | done |
+| Avala Global | next |
 | Anomaly Capital | to do |
 | Addition | to do |
 | SRS Investment Management | to do |
