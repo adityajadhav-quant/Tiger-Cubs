@@ -19,8 +19,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Pantera Capital](pantera-capital.md) | done |
 | [D1 Capital Partners](d1-capital-partners.md) | done |
 | [Avala Global](avala-global.md) | done |
-| Anomaly Capital | next |
-| Addition | to do |
+| [Anomaly Capital](anomaly-capital.md) | done |
+| Addition | next |
 | SRS Investment Management | to do |
 | Tybourne Capital | to do |
 | Sylebra Capital | to do |
