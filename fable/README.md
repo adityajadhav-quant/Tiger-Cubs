@@ -12,8 +12,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Coatue Management](coatue-management.md) | done |
 | [Tiger Global Management](tiger-global-management.md) | done |
 | [Steadfast Capital Management](steadfast-capital-management.md) | done (facts only) |
-| Discovery Capital Management | next |
-| Egerton Capital | to do |
+| [Discovery Capital Management](discovery-capital-management.md) | done |
+| Egerton Capital | next |
 | Deerfield Management | to do |
 | Light Street Capital | to do |
 | Pantera Capital | to do |
