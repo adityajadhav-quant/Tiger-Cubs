@@ -21,7 +21,7 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Avala Global](avala-global.md) | done |
 | [Anomaly Capital](anomaly-capital.md) | done |
 | [Addition](addition.md) | done |
-| SRS Investment Management | next |
-| Tybourne Capital | to do |
+| [SRS Investment Management](srs-investment-management.md) | done |
+| Tybourne Capital | next |
 | Sylebra Capital | to do |
 | Alpha Wave Global | to do |
