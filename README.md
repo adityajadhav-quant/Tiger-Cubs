@@ -1,11 +1,79 @@
-# Tiger cub research
+# Tiger Cubs
 
-Researching the Tiger cub hedge funds: the firms founded by people who trained under
-Julian Robertson at Tiger Management, and the "grand-cubs" founded by their alumni.
+Research on the Tiger cub hedge funds: the firms founded by people who trained under Julian
+Robertson at Tiger Management, and the "grand-cubs" founded by their alumni.
 
-The goal is to understand how these investors actually pick stocks: who runs each firm,
-what they look for, how they build a long/short book, and where to hear it in their own words.
+The aim is to learn how these investors think and pick stocks, in their own words: who runs
+each firm, what they look for in a company, how they build a long/short book, what they got
+wrong, and which people and books shaped them. The research covers the investment side only:
+founders, CIOs, co-CIOs and senior portfolio managers, not operations, finance, legal or
+investor-relations staff.
 
+**What is here:** 19 funds (11 cubs and 8 grand-cubs), each with a readable
+brief and a full sourced profile. Every fund finished its research pass on 2026-12-10.
+
+## Contents
+
+- [How to use this repo](#how-to-use-this-repo)
+- [The funds](#the-funds)
+- [The Tiger family](#the-tiger-family)
+- [What the cubs have in common](#what-the-cubs-have-in-common)
+- [How the research is done](#how-the-research-is-done)
+- [Sources](#sources)
+
+## How to use this repo
+
+| Folder or file | What it holds |
+| --- | --- |
+| [`briefs/`](briefs/) | One brief per fund, written to be read start to finish. A section for each investment leader (background and path, how they think, how they analyse a company, how their views changed, mistakes and lessons, people and books), then "The firm today". Most of the text is the investors' own words, in quotation marks, with a source link after each paragraph. |
+| [`profiles/`](profiles/) | The evidence behind each brief: every checked quote and fact, grouped by person and by topic (Tiger years, background, how they think, how they analyse a company, mistakes and lessons, people and books, the firm), each with its source link and date. Use it to check a line in a brief or to see everything collected on one person. |
+| [`funds.txt`](funds.txt) | The list of funds the research covers, cubs first, then grand-cubs. |
+| [`status/`](status/) | Progress records: how many people, sources, quotes and facts each fund ended with (`progress.json`), funds that hit errors (`failures.md`), and the note that the pass is finished (`complete.txt`). |
+| [`run.py`](run.py) | The research pipeline, described under [How the research is done](#how-the-research-is-done). |
+| [`.github/workflows/research.yml`](.github/workflows/research.yml) | The GitHub Actions job that runs `run.py`. |
+
+**Where to start:** read a brief first. When a quote or claim matters, open the same fund's
+profile to see it with its date and source, then follow the link to the original.
+
+## The funds
+
+The counts come from `status/progress.json`. "Sources read" is the number of pages saved and
+read in full; "Quotes kept" is the number of the investors' own passages that passed the word
+for word check. Where few quotes were found (Steadfast, Anomaly, SRS, Tybourne), little of these leaders' own
+words turned up in text sources, so the brief rests mostly on sourced facts.
+
+### Cubs
+
+Founded by Tiger Management alumni.
+
+| Fund | Investment leaders covered | Sources read | Quotes kept | Brief | Profile |
+| --- | --- | ---: | ---: | --- | --- |
+| Lone Pine Capital | Stephen Mandel, David Craver, Kelly Granat, Rahul Anne, Mala Gaonkar | 12 | 64 | [brief](briefs/lone-pine-capital.md) | [profile](profiles/lone-pine-capital.md) |
+| Viking Global Investors | Andreas Halvorsen, David Ott, Brian Olson, Justin Walsh, Previn Mankodi, and 10 more | 21 | 63 | [brief](briefs/viking-global-investors.md) | [profile](profiles/viking-global-investors.md) |
+| Maverick Capital | Lee S. Ainslie III, Ben Silver, David Tykocinski, Andrew Homan, Andrew Warford, and 2 more | 23 | 153 | [brief](briefs/maverick-capital.md) | [profile](profiles/maverick-capital.md) |
+| Coatue Management | Philippe Laffont, Thomas Laffont, Jaimin Rangwalla, Kris Fredrickson, Michael Gilroy, and 2 more | 23 | 221 | [brief](briefs/coatue-management.md) | [profile](profiles/coatue-management.md) |
+| Tiger Global Management | Chase Coleman III, Scott Frantz, Scott Shleifer, Evan Feinberg, Griffin Schroeder, and 3 more | 25 | 25 | [brief](briefs/tiger-global-management.md) | [profile](profiles/tiger-global-management.md) |
+| Steadfast Capital Management | Robert S. Pitts | 22 | 0 | [brief](briefs/steadfast-capital-management.md) | [profile](profiles/steadfast-capital-management.md) |
+| Discovery Capital Management | Robert Citrone, Harry Krensky, Vadim Kovshov, Jasjit Rekhi | 15 | 55 | [brief](briefs/discovery-capital-management.md) | [profile](profiles/discovery-capital-management.md) |
+| Egerton Capital | John Armitage, William Bollinger, Nicolai Tangen | 14 | 141 | [brief](briefs/egerton-capital.md) | [profile](profiles/egerton-capital.md) |
+| Deerfield Management | Arnold Snider, James E. Flynn, Konstantinos Aprilakis, Brian Bizoza, Andrew ElBardissi, and 1 more | 13 | 48 | [brief](briefs/deerfield-management.md) | [profile](profiles/deerfield-management.md) |
+| Light Street Capital | Glen Kacher, Gaurav Gupta, Kevin Sullivan, Shef Osborn, Jay Kahn | 14 | 25 | [brief](briefs/light-street-capital.md) | [profile](profiles/light-street-capital.md) |
+| Pantera Capital | Dan Morehead, Cosmo Jiang, Paul Veradittakit, Lauren Stephanian, Franklin Bi, and 1 more | 29 | 321 | [brief](briefs/pantera-capital.md) | [profile](profiles/pantera-capital.md) |
+
+### Grand-cubs
+
+Founded by alumni of a cub.
+
+| Fund | Came from | Investment leaders covered | Sources read | Quotes kept | Brief | Profile |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| D1 Capital Partners | Viking | Dan Sundheim | 19 | 24 | [brief](briefs/d1-capital-partners.md) | [profile](profiles/d1-capital-partners.md) |
+| Avala Global | Viking | Divya Nettimi | 19 | 32 | [brief](briefs/avala-global.md) | [profile](profiles/avala-global.md) |
+| Anomaly Capital | Viking | Ben Jacobs, Chris Smeraldo | 13 | 0 | [brief](briefs/anomaly-capital.md) | [profile](profiles/anomaly-capital.md) |
+| Addition | Tiger Global | Lee Fixel, Robbie Horwitz, Aaron Schildkrout, Andrew Miskiewicz, Jason Schneider | 24 | 19 | [brief](briefs/addition.md) | [profile](profiles/addition.md) |
+| SRS Investment Management | Tiger Global | Karthik Sarma, Jagdeep Pahwa | 11 | 1 | [brief](briefs/srs-investment-management.md) | [profile](profiles/srs-investment-management.md) |
+| Tybourne Capital | Lone Pine | Eashwar Krishnan, Bosun Hau, Amar Anand | 24 | 7 | [brief](briefs/tybourne-capital.md) | [profile](profiles/tybourne-capital.md) |
+| Sylebra Capital | Coatue | Daniel Gibson, Jeffrey Fieler, Karan Saraf | 15 | 25 | [brief](briefs/sylebra-capital.md) | [profile](profiles/sylebra-capital.md) |
+| Alpha Wave Global | Blue Ridge | Rick Gerson, Navroz Udwadia, Ryan Khoury, Ravi Thakran | 20 | 101 | [brief](briefs/alpha-wave-global.md) | [profile](profiles/alpha-wave-global.md) |
 
 ## The Tiger family
 
@@ -67,7 +135,7 @@ As of December 2026, from firm websites and press reports.
 | Firm | Founder | Investment leadership now | Notes |
 | --- | --- | --- | --- |
 | Viking Global | Andreas Halvorsen (now CEO) | CIO Justin Walsh; Deputy CIO Previn Mankodi | About $55B. Ning Jin, co-CIO from 2017, left in 2024 to launch Avantyr |
-| Lone Pine Capital | Stephen Mandel (stepped back about 2018) | Co-CIOs David Craver and Rahul Anne | About $20B, about 75% long-only. Kelly Granat, co-CIO until 2026, is leaving for Atreides |
+| Lone Pine Capital | Stephen Mandel (left day-to-day portfolio management in 2019) | Co-CIOs David Craver and Rahul Anne | About $20B, about 75% long-only. Kelly Granat, co-CIO until 2026, is leaving for Atreides |
 | Maverick Capital | Lee Ainslie | Co-CIOs Ben Silver and David Tykocinski | Fundamental book supported by a quant research team |
 | Coatue Management | Philippe Laffont | Philippe Laffont; Thomas Laffont leads private investing | Technology focus, large private book |
 | Tiger Global Management | Chase Coleman | Coleman oversees all investing | Over $50B, public and venture |
@@ -84,11 +152,11 @@ As of December 2026, from firm websites and press reports.
 | Matrix Capital | David Goel | Closed 2024 |
 | Archegos (earlier Tiger Asia) | Bill Hwang | Collapsed in 2021 under heavy leverage; the cautionary case |
 
-### Grand-cubs
+### All known grand-cubs
 
 Funds started by alumni of the cubs. Founder and start year in brackets.
 
-- **From Viking** (the most spin-offs): D1 (Dan Sundheim, 2018), Avala Global (Divya Nettimi, 2021),
+- **From Viking** (the most spin-offs): D1 (Dan Sundheim, 2018), Avala Global (Divya Nettimi, 2022),
   Anomaly (Ben Jacobs, 2019), Avantyr (Ning Jin, 2025), Junto (James Parsons), Voyager Global
   (Grant Wonders, 2021)
 - **From Tiger Global:** Addition (Lee Fixel, 2020), SRS (Karthik Sarma, 2007), Cat Rock
@@ -104,6 +172,9 @@ The fullest public list is
 [Wikipedia's list of Tiger cubs](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)).
 Its status column can be out of date.
 
+The diagram and tables above also show cubs that are not researched here (Blue Ridge, Shumway,
+Matrix, Archegos and others), for completeness. The researched funds are the ones in
+[The funds](#the-funds).
 
 ## What the cubs have in common
 
@@ -135,11 +206,58 @@ Pine says it does not care about beats and misses and relies on a three-to-five-
 Maverick runs a balanced long/short book; Lone Pine keeps a smaller short book in industries
 where value is being destroyed.
 
+These patterns come from the interviews, talks and letters listed under [Sources](#sources)
+and from the briefs.
+
+## How the research is done
+
+Each fund goes through five stages in `run.py`, and progress is saved after each one, so a run
+that is cut short picks up where it stopped:
+
+1. **People.** List the fund's investment leaders, current and recent: founders, CIOs, co-CIOs,
+   deputy CIOs and lead portfolio managers, including those who left to start their own funds.
+   Operations, finance, legal, investor-relations and marketing people are left out.
+2. **Collect.** Search for places where each of those people speaks in their own words:
+   interview and podcast transcripts, conference and university talks, student-magazine
+   interviews such as Graham & Doddsville, investor letters published in full, plus firm
+   websites, SEC filings and established financial press for facts. The full text of each page
+   is saved (up to 40 per fund). A second search goes wider when little is found, deeper when a
+   lot is, and targets anyone with few sources.
+3. **Extract.** Every saved source is read in full. Quotes and facts are copied out, and code
+   keeps only those that appear word for word in the saved text. Quotes from anyone not on the
+   list are dropped, and near-duplicates are merged.
+4. **Assemble.** The brief is written from the checked quotes only, giving every investment
+   leader the same depth as the founder. Code checks every quote in the brief again.
+5. **Review.** Each quote in the brief is read beside the paragraph it came from. Any quote used
+   in a sense it did not have, or given to the wrong speaker, is removed.
+
+### Sourcing rules
+
+- **Quotes are verbatim.** Same words, same order, same spelling: no ellipses, no joined
+  passages, no fixed grammar. Only the person's own words count: in a Q&A, the answer, never
+  the question.
+- **Nothing is made up.** Every fact in a brief carries a link to the page it came from. Linking
+  text between quotes may be written fresh, but it states only what the sources say.
+- **Depth follows the material.** Where a person has given many interviews, the brief digs deep;
+  where there are few, it uses the best of them.
+- **Text sources only.** The automated search skips video and audio-only pages, social media
+  and paywalled sites (WSJ, FT, Bloomberg, Institutional Investor). The YouTube interviews under
+  [Sources](#sources) are kept separately as viewing leads.
+- **Own words first.** Transcripts, letters and talks rank above interviews, which rank above
+  articles that quote the person.
+
+### Running it
+
+The workflow runs only when started by hand from the Actions tab ("Run workflow"); nothing
+starts it on a schedule. A run researches up to three funds, or one named fund as a test. The
+current pass is finished, so further runs do nothing until `status/progress.json` and
+`status/complete.txt` are deleted to start a fresh pass.
+
 ## Sources
 
 ### Watch
 
-Video titles are as listed on YouTube. These are leads to watch, not yet summarised here.
+Video titles are as listed on YouTube. These are leads to watch by hand: the automated research reads text pages only and skips video, so nothing from these videos is in the briefs or profiles yet.
 
 | Who | Video |
 | --- | --- |
@@ -181,4 +299,3 @@ Video titles are as listed on YouTube. These are leads to watch, not yet summari
 - *More Money Than God* by Sebastian Mallaby, which covers Tiger and the cubs
 - Harvard Business School case: *Maverick Capital* (204-013), on growth and portfolio construction
 - Harvard Business School case: *Viking Global Investors: Public Heritage, Private Opportunities* (2023)
-
