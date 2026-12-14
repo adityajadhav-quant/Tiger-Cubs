@@ -20,8 +20,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [D1 Capital Partners](d1-capital-partners.md) | done |
 | [Avala Global](avala-global.md) | done |
 | [Anomaly Capital](anomaly-capital.md) | done |
-| Addition | next |
-| SRS Investment Management | to do |
+| [Addition](addition.md) | done |
+| SRS Investment Management | next |
 | Tybourne Capital | to do |
 | Sylebra Capital | to do |
 | Alpha Wave Global | to do |
