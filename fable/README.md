@@ -22,6 +22,6 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 | [Anomaly Capital](anomaly-capital.md) | done |
 | [Addition](addition.md) | done |
 | [SRS Investment Management](srs-investment-management.md) | done |
-| Tybourne Capital | next |
-| Sylebra Capital | to do |
+| [Tybourne Capital](tybourne-capital.md) | done |
+| Sylebra Capital | next |
 | Alpha Wave Global | to do |
