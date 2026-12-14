@@ -1,0 +1,27 @@
+# Fable write-ups
+
+One file per fund, written by the Fable model from the checked quotes and facts in `profiles/`. Each file opens with a summary, then covers every investment leader in flowing prose, with the investors' words quoted exactly and every fact linked to its source.
+
+`check_quotes.py` confirms that every quote in a write-up appears word for word in the fund's profile: `python3 fable/check_quotes.py . lone-pine-capital`
+
+| Fund | Status |
+|---|---|
+| [Lone Pine Capital](lone-pine-capital.md) | done |
+| Viking Global Investors | next |
+| Maverick Capital | to do |
+| Coatue Management | to do |
+| Tiger Global Management | to do |
+| Steadfast Capital Management | to do |
+| Discovery Capital Management | to do |
+| Egerton Capital | to do |
+| Deerfield Management | to do |
+| Light Street Capital | to do |
+| Pantera Capital | to do |
+| D1 Capital Partners | to do |
+| Avala Global | to do |
+| Anomaly Capital | to do |
+| Addition | to do |
+| SRS Investment Management | to do |
+| Tybourne Capital | to do |
+| Sylebra Capital | to do |
+| Alpha Wave Global | to do |
