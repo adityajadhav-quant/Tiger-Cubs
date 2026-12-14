@@ -8,8 +8,8 @@ One file per fund, written by the Fable model from the checked quotes and facts 
 |---|---|
 | [Lone Pine Capital](lone-pine-capital.md) | done |
 | [Viking Global Investors](viking-global-investors.md) | done |
-| Maverick Capital | next |
-| Coatue Management | to do |
+| [Maverick Capital](maverick-capital.md) | done |
+| Coatue Management | next |
 | Tiger Global Management | to do |
 | Steadfast Capital Management | to do |
 | Discovery Capital Management | to do |
